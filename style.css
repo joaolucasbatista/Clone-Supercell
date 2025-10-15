@@ -1,0 +1,82 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url(assets/Background_Arena.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    font-family: "Jost", sans-serif;
+}
+
+header {
+    padding: 10px 0;
+}
+.container {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 15px 40px;
+    background-color: black;
+    gap: 60px;
+}
+
+.container img {
+    width: 80px;
+}
+
+.list ul{
+    display: flex;
+    list-style-type: none;
+    gap: 20px;
+}
+
+.list ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    font-weight: 500px;
+    transition: opacity 0.3s;
+}
+
+.list ul li a:hover {
+    opacity: 0.7;
+}
+
+.buttons {
+    margin-left: auto;
+    display: flex;
+    gap: 15px;
+}
+
+.btn1 {
+    padding: 10px 20px;
+    background-color: black;
+    border: 1px solid white;
+    color: white;
+    transition: 0.3s;
+}
+
+.btn1:hover {
+    background-color: white;
+    color: black;
+    cursor: pointer;
+}
+
+.btn2 {
+    padding: 10px 20px;
+    background-color: white;
+    border: none;
+    transition: 0.3s;
+}
+
+.btn2:hover {
+    background-color: black;
+    color: white;
+    border: 1px solid white;
+    cursor: pointer;
+}
