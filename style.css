@@ -5,15 +5,20 @@
 }
 
 body {
-    background-image: url(assets/Background_Arena.jpg);
-    background-size: cover;
-    background-repeat: no-repeat;
     font-family: "Jost", sans-serif;
 }
 
 header {
+    background-image: url(assets/Background_Arena.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 700px;
     padding: 10px 0;
+    position: relative;
+    z-index: 100;
 }
+
 .container {
     display: flex;
     justify-content: flex-start;
@@ -23,23 +28,26 @@ header {
     padding: 15px 40px;
     background-color: black;
     gap: 60px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
 }
 
 .container img {
     width: 80px;
 }
 
-.list ul{
+.list ul {
     display: flex;
     list-style-type: none;
-    gap: 20px;
+    gap: 30px;
 }
 
 .list ul li a {
     text-decoration: none;
     color: white;
     font-size: 16px;
-    font-weight: 500px;
+    font-weight: 500; 
     transition: opacity 0.3s;
 }
 
@@ -53,30 +61,111 @@ header {
     gap: 15px;
 }
 
+.btn1, .btn2 {
+    padding: 10px 25px; 
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
 .btn1 {
-    padding: 10px 20px;
-    background-color: black;
-    border: 1px solid white;
+    background-color: transparent;
+    border: 2px solid white; 
     color: white;
-    transition: 0.3s;
 }
 
 .btn1:hover {
     background-color: white;
     color: black;
-    cursor: pointer;
 }
 
 .btn2 {
-    padding: 10px 20px;
     background-color: white;
-    border: none;
-    transition: 0.3s;
+    border: 2px solid white; 
+    color: black;
 }
 
 .btn2:hover {
-    background-color: black;
+    background-color: transparent;
     color: white;
-    border: 1px solid white;
+}
+
+main {
+    padding: 80px 120px;
+    background-color: white;
+    position: relative;
+    z-index: 1;
+}
+
+.one-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 100px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.one-section > figure {
+    flex: 1;
+    margin: 0;
+    max-width: 400px;
+}
+
+.one-section > figure img {
+    width: 110%;
+    height: auto;
+    display: block;
+}
+
+.text {
+    flex: 1;
+    max-width: 650px; 
+}
+
+.text h1 {
+    font-family: "Anton", sans-serif;
+    font-size: 40px;
+    font-weight: 400;
+    margin-bottom: 30px;
+    line-height: 1.2;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.text p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #333;
+    margin-bottom: 35px;
+}
+
+.plataforms {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.plataforms figure {
+    margin: 0;
+}
+
+.plataforms img {
+    height: 55px;
+    width: auto;  
+    display: block;
     cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.plataforms img:hover {
+    transform: scale(1.05);
+}
+
+.news-grid {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
 }
